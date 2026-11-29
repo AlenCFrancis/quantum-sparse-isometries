@@ -1,0 +1,13 @@
+# Local Python environments and bytecode
+.venv/
+__pycache__/
+*.pyc
+
+# Local test artifacts
+.pytest_cache/
+.pytest-*-tmp/
+
+# Benchmark reruns (published outputs are under results/)
+/benchmark_results/
+/benchmark_results_check/
+/benchmark_final_check/

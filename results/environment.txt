@@ -1,0 +1,6 @@
+Python 3.14.6
+qiskit 2.6.2
+qiskit-aer 0.18.4
+
+Benchmark command (from the project root):
+.\.venv\Scripts\python.exe -m src.benchmark --trials 200 --seed 2026 --verify-fidelity --output-dir results
